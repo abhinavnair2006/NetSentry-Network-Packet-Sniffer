@@ -1,0 +1,11 @@
+# NetSentry - Intelligent Network Traffic Analyzer
+# Python dependencies
+
+scapy>=2.5.0
+streamlit>=1.35.0
+plotly>=5.22.0
+pandas>=2.2.0
+fpdf2>=2.7.9
+matplotlib>=3.9.0
+psutil>=5.9.8
+pytest>=8.0.0
