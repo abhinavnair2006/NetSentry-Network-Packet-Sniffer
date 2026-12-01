@@ -213,12 +213,12 @@ NetSentry boots cleanly in **Demo Mode** so anyone (including recruiters or viva
 
 ## Screenshots (Portfolio Placeholders)
 
-- `[Screenshot 1: Overview Dashboard with KPI Cards, Threat Score Gauge & Plotly Charts]`
-- `[Screenshot 2: Live Packet Capture & Interface Selector]`
-- `[Screenshot 3: Packet Explorer & Safe Metadata Inspector]`
-- `[Screenshot 4: Threat Detection Engine & Rule Contributions]`
-- `[Screenshot 5: Alert Center with SQLite Review Tracking]`
-- `[Screenshot 6: PCAP Analyzer & PDF Security Report]`
+![](p11.png)
+![](p12.png)
+![](p13.png)
+![](p14.png)
+![](p15.png)
+![](p16.png)
 
 ---
 
